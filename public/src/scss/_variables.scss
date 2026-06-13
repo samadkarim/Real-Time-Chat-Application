@@ -1,0 +1,56 @@
+$main_color: #B1454A;
+$secondary_color: #FFF0DE;
+$selection_color: #f7ecec;
+$background_color: #E5E5E5;
+
+$button_color: #1F1E31;
+$border_color_light: #ccc;
+
+$text_main_color: #121212;
+$text_secondary_color: #333333;
+$text_color: #888888;
+
+$recieved_message_color: #B4703D;
+$sended_message_color: #586e4c;
+
+$white: #fff;
+$modal_bg: #00000076;
+
+// Enhanced color palette
+$primary_light: #E8A0A3;
+$primary_dark: #8B2E32;
+$accent_color: #FFB84D;
+$success_color: #27AE60;
+$error_color: #E74C3C;
+$info_color: #3498DB;
+
+// Gradients
+$gradient: linear-gradient(
+  $main_color 0%,
+  $main_color 130px,
+  $secondary_color 130px,
+  $secondary_color 100%
+);
+
+$gradient_primary: linear-gradient(135deg, $main_color 0%, $primary_light 100%);
+$gradient_secondary: linear-gradient(135deg, $secondary_color 0%, $accent_color 100%);
+$gradient_subtle: linear-gradient(135deg, rgba(177, 69, 74, 0.05) 0%, rgba(255, 176, 77, 0.05) 100%);
+
+$border_round: 50%;
+
+$gap_lg: 2rem;
+$gap_md: 1rem;
+$gap_sm: 0.5rem;
+
+$base: 5px;
+
+// Shadow definitions
+$shadow_sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+$shadow_md: 0 4px 8px rgba(0, 0, 0, 0.12);
+$shadow_lg: 0 8px 16px rgba(0, 0, 0, 0.15);
+$shadow_xl: 0 12px 24px rgba(0, 0, 0, 0.18);
+
+// Transitions
+$transition_fast: 0.15s ease;
+$transition_base: 0.3s ease;
+$transition_slow: 0.5s ease;

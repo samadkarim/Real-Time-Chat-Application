@@ -1,0 +1,132 @@
+.user-info{
+    position: relative;
+    @include flex_center;
+    gap: $gap_lg;
+    padding: $gap_sm $gap_md;
+    min-height: $base * 18;
+    background-color: $main_color;
+
+    &::after{
+        position: absolute;
+        content: '';
+        top: 0;
+        left: 29.95%;
+        height: 10%;
+        background-color: $selection_color;
+        width: calc($base / 5);
+
+        @media screen and (min-width: 720px) and (max-width: 1080px) {
+            left: 34.9%;
+        }
+    }
+
+    .user-data {
+        @include flex_center;
+        gap: $gap_md;
+
+        .profile-pic {
+            border-radius: $border_round;
+            height: $gap_lg * 1.5;
+            width: $gap_lg * 1.5;
+            object-fit: cover;
+            display: block;
+        }
+
+        .user-name {
+            h4 {
+                margin: 0;
+                color: $white;
+                font-size: $gap_lg * 0.9;
+                font-weight: 600;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+        }
+    }
+
+    .buttons {
+        margin-left: auto;
+        display: flex;
+        align-items: center;
+        gap: $gap_sm;
+
+        button {
+            min-width: calc($gap_lg * 1.5);
+        }
+
+        @media screen and (min-width: 720px) and (max-width: 1080px) {
+            gap: $gap_md;
+        }
+    }
+
+    .dropdown-container {
+        position: relative;
+
+        .menu-toggle {
+            cursor: pointer;
+            font-size: $gap_md * 1.5;
+            padding: $gap_sm;
+            border: none;
+            background: none;
+            color: $white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: $gap_sm;
+            transition: background-color 0.2s ease;
+
+            &:hover {
+                background-color: rgba(255, 255, 255, 0.15);
+            }
+
+            &:active {
+                background-color: rgba(255, 255, 255, 0.25);
+            }
+        }
+
+        .dropdown-menu {
+            position: absolute;
+            top: calc(100% + $gap_sm);
+            right: 0;
+            background: $white;
+            border-radius: $gap_sm;
+            box-shadow: 0 $gap_sm $gap_lg rgba(0, 0, 0, 0.15);
+            z-index: 1000;
+            min-width: 180px;
+            overflow: hidden;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+
+            .dropdown-item {
+                display: flex;
+                align-items: center;
+                gap: $gap_sm;
+                width: 100%;
+                padding: $gap_md $gap_md;
+                background: none;
+                border: none;
+                cursor: pointer;
+                font-size: $gap_md * 0.95;
+                color: $text_color;
+                text-align: left;
+                transition: background-color 0.2s ease, color 0.2s ease;
+
+                svg {
+                    font-size: $gap_md * 1.2;
+                }
+
+                &:hover {
+                    background-color: $selection_color;
+                }
+
+                &.logout {
+                    color: #dc3545;
+
+                    &:hover {
+                        background-color: rgba(220, 53, 69, 0.1);
+                    }
+                }
+            }
+        }
+    }
+}
