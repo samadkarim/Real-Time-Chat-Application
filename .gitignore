@@ -54,3 +54,4 @@ node_modules/
 .env
 # Ignore Windows reserved Aux component folder if present
 public/src/components/Aux/
+public/src/scss/components/aux/
